@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="236" viewBox="0 0 1080 236" role="img" aria-labelledby="title description">
+  <title id="title">AesDistill</title>
+  <desc id="description">Distilling Generative Aesthetics for Image Color Enhancement. Overlapping blue, violet and orange tone curves echo the color transforms learned by the student.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2=".13" gradientUnits="objectBoundingBox">
+      <stop stop-color="#F1F7FA"/><stop offset=".53" stop-color="#FAFAF7"/><stop offset="1" stop-color="#F9EDE0"/>
+    </linearGradient>
+    <linearGradient id="blue">
+      <stop stop-color="#123E73"/><stop offset="1" stop-color="#4B87AB"/>
+    </linearGradient>
+    <linearGradient id="orange">
+      <stop stop-color="#9D3E0C"/><stop offset="1" stop-color="#CD7540"/>
+    </linearGradient>
+    <linearGradient id="front" x2=".8" y2="1">
+      <stop stop-color="#FFF7EF"/><stop offset="1" stop-color="#F3D5B9"/>
+    </linearGradient>
+    <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse" x="12" y="8">
+      <path d="M0 19V0H19" stroke="currentColor" stroke-width=".8" fill="none" opacity=".31"/>
+    </pattern>
+    <clipPath id="bounds"><rect x="1" y="1" width="1078" height="234" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1080" height="236" fill="url(#paper)"/>
+    <g font-family="'Arial Rounded MT Bold', 'Trebuchet MS', Arial, sans-serif">
+      <text x="40" y="109" font-size="87" font-weight="bold" letter-spacing="-4"><tspan fill="url(#blue)">Aes</tspan><tspan fill="url(#orange)">Distill</tspan></text>
+      <text x="45" y="161" fill="#263D52" font-family="'Trebuchet MS',Arial,sans-serif" font-size="29">Distilling Generative Aesthetics</text>
+      <text x="45" y="198" fill="#263D52" font-family="'Trebuchet MS',Arial,sans-serif" font-size="29">for Image Color Enhancement</text>
+    </g>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <g transform="matrix(1 -.16 .17 1 667 58)" color="#305C78">
+        <rect width="182" height="134" rx="8" fill="#B8D5E7" stroke="#6D9AB4" stroke-width="1.4"/>
+        <rect x="11" y="9" width="160" height="116" rx="4" fill="url(#grid)"/>
+        <path d="M12 119C46 113 64 97 78 75S122 24 169 14" fill="none" stroke="#366C91" stroke-width="4"/>
+      </g>
+      <g transform="matrix(1 -.16 .17 1 728 65)" color="#665077">
+        <rect width="182" height="134" rx="8" fill="#D1CCDF" stroke="#A094B0" stroke-width="1.4"/>
+        <rect x="11" y="9" width="160" height="116" rx="4" fill="url(#grid)"/>
+        <path d="M12 119C53 117 57 81 80 63S139 47 169 14" fill="none" stroke="#786391" stroke-width="4"/>
+      </g>
+      <g transform="matrix(1 -.16 .17 1 789 72)" color="#A97555">
+        <rect width="182" height="134" rx="8" fill="url(#front)" stroke="#BE8964" stroke-width="1.4"/>
+        <rect x="11" y="9" width="160" height="116" rx="4" fill="url(#grid)"/>
+        <path d="M12 119 169 14" fill="none" stroke="#BEA388" stroke-width="1.2" stroke-dasharray="3 5"/>
+        <path d="M12 119C53 115 63 83 90 60S142 37 169 14" fill="none" stroke="#A44C26" stroke-width="4.3"/>
+        <g fill="#FFF6EC" stroke="#A44C26" stroke-width="2.4"><circle cx="12" cy="119" r="3.5"/><circle cx="90" cy="60" r="4.8"/><circle cx="169" cy="14" r="3.5"/></g>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1078" height="234" rx="16" fill="none" stroke="#D8DEDC" stroke-width="1.3"/>
+</svg>

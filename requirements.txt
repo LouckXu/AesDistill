@@ -1,0 +1,5 @@
+# Install a mutually compatible PyTorch/torchvision build for your device first.
+torch>=2.7
+torchvision>=0.22
+numpy>=2.0
+Pillow>=11.0

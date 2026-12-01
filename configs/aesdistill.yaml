@@ -1,0 +1,49 @@
+seed: 2026
+teachers:
+- flux2_dev
+- step1x_v1p2
+- hunyuan3_distil
+- firered_edit_v1p1
+model:
+  pretrained: true
+  encoder_size: 256
+  width: 64
+  curve_bins: 32
+  grid_size: 16
+  grid_depth: 8
+  use_local: true
+matching:
+  model_name: facebook/dinov2-small
+  local_files_only: false
+  grid_size: 28
+  max_displacement: 4
+  min_cosine: 0.55
+  min_margin: 0.02
+  cycle_tolerance: 1.5
+loss:
+  use_matching: true
+  use_confidence: true
+  color_scales:
+  - 32
+  - 64
+  - 128
+  distribution_regions: 2
+  color_weight: 1.0
+  distribution_weight: 0.25
+  grid_smooth_weight: 0.005
+  curve_smooth_weight: 0.001
+  gamut_weight: 0.02
+training:
+  image_size: 384
+  epochs: 30
+  batch_size: 4
+  accumulation: 4
+  workers: 4
+  learning_rate: 0.0003
+  encoder_learning_rate: 3.0e-05
+  weight_decay: 0.0001
+  mixed_precision: true
+  global_warmup_epochs: 2
+  local_ramp_epochs: 4
+  validation_every: 2
+  log_every: 100
